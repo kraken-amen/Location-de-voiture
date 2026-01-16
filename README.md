@@ -77,7 +77,7 @@ location de voiture/
 
 1. **Cloner le projet**
    ```bash
-   git clone <url-du-repo>
+   git clone https://github.com/kraken-amen/Location-de-voiture.git
    cd amen
    ```
 
