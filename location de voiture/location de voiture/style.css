@@ -1,0 +1,28 @@
+header{
+    background-color: aquamarine;
+    text-align: center;
+}
+nav{
+    margin-top: 20px;
+    float: left;
+}
+section{
+    display: flex;
+    width: 900px;
+    height: 400px;
+}
+footer{
+    margin-top: 20px;
+    background-color: aquamarine;
+}
+iframe{
+    margin-top: 20px;
+    height: 400px;
+    width: 900px;
+    margin-left: 350px;
+
+}
+h2{
+    text-align: center;
+    color: antiquewhite;
+}
